@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#6d28d9">
+  <meta name="description" content="Discover your next favourite at Kharanshu Mart — fashion, lifestyle, and everyday essentials in one place.">
+  <title>Kharanshu Mart — Find your next favourite</title>
+  <link rel="icon" href="assets/images/logo.svg">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body id="top">
+  <div id="site-header"></div>
+
+  <main>
+    <section class="home-hero container-fluid px-3 px-lg-5">
+      <div id="kmSlider" class="carousel slide" data-ride="carousel"><div class=carousel-inner><div class="carousel-item active"><div class="km-hero" style="background:#14532d"><h1>Daily essentials</h1><p>Rice, atta, dal and more</p><a href="product.html?category=Grocery" class="btn btn-warning">Shop now</a></div></div><div class="carousel-item"><div class="km-hero" style="background:#1e3a8a"><h1>Mobiles &amp; accessories</h1><p>Stay connected</p><a href="product.html?category=Mobiles" class="btn btn-warning">Shop now</a></div></div><div class="carousel-item"><div class="km-hero" style="background:#831843"><h1>Fashion for everyone</h1><p>Sarees, kurtis and dresses</p><a href="product.html?category=Women" class="btn btn-warning">Shop now</a></div></div></div><a class="carousel-control-prev" href="#kmSlider" data-slide="prev"><span class="carousel-control-prev-icon"></span></a><a class="carousel-control-next" href="#kmSlider" data-slide="next"><span class="carousel-control-next-icon"></span></a></div>
+      <div class="home-trust-row" aria-label="Shopping benefits">
+        <div><i class="fas fa-box-open"></i><span>Something for every day</span></div>
+        <div><i class="fas fa-truck-fast"></i><span>Fast, reliable delivery</span></div>
+        <div><i class="fas fa-heart"></i><span>Picked with care</span></div>
+      </div>
+    </section>
+
+    <div class="container mt-4"><div class="km-deals"><h3>Budget deals under ₹500</h3><div class="row" id="deal-row"></div></div></div>
+
+    <section class="department-section py-5 mt-4">
+      <div class="container">
+        <div class="home-section-heading d-flex flex-wrap justify-content-between align-items-end mb-4">
+          <div><span class="home-kicker">A little bit of everything</span><h2>Shop by department</h2><p>Find your kind of something.</p></div>
+          <a href="category.html" class="home-text-link mb-2">All departments <i class="fas fa-arrow-right ml-1"></i></a>
+        </div>
+        <div class="department-grid" id="department-grid">
+<a class="department-tile" href="product.html?category=Grocery"><span style="font-size:2rem">🛒</span><span>Grocery</span></a>
+<a class="department-tile" href="product.html?category=Fruits%20%26%20Vegetables"><span style="font-size:2rem">🥦</span><span>Fruits & Vegetables</span></a>
+<a class="department-tile" href="product.html?category=Dairy%20%26%20Bakery"><span style="font-size:2rem">🥛</span><span>Dairy & Bakery</span></a>
+<a class="department-tile" href="product.html?category=Men"><span style="font-size:2rem">👔</span><span>Men</span></a>
+<a class="department-tile" href="product.html?category=Women"><span style="font-size:2rem">👗</span><span>Women</span></a>
+<a class="department-tile" href="product.html?category=Kids%20%26%20Toys"><span style="font-size:2rem">🧸</span><span>Kids & Toys</span></a>
+<a class="department-tile" href="product.html?category=Footwear"><span style="font-size:2rem">👟</span><span>Footwear</span></a>
+<a class="department-tile" href="product.html?category=Mobiles"><span style="font-size:2rem">📱</span><span>Mobiles</span></a>
+<a class="department-tile" href="product.html?category=Electronics"><span style="font-size:2rem">🎧</span><span>Electronics</span></a>
+<a class="department-tile" href="product.html?category=Appliances"><span style="font-size:2rem">🔌</span><span>Appliances</span></a>
+<a class="department-tile" href="product.html?category=Home%20%26%20Furniture"><span style="font-size:2rem">🛋️</span><span>Home & Furniture</span></a>
+<a class="department-tile" href="product.html?category=Beauty"><span style="font-size:2rem">💄</span><span>Beauty</span></a>
+<a class="department-tile" href="product.html?category=Books"><span style="font-size:2rem">📚</span><span>Books</span></a>
+<a class="department-tile" href="product.html?category=Sports"><span style="font-size:2rem">🏏</span><span>Sports</span></a>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="container py-5 home-featured-section">
+      <div class="home-section-heading d-flex flex-wrap justify-content-between align-items-end mb-4">
+        <div><span class="home-kicker">The ones to know</span><h2>Made for your wishlist</h2><p>Customer favourites and fresh finds, all in one place.</p></div>
+        <a href="product.html" class="home-text-link mb-2">See everything <i class="fas fa-arrow-right ml-1"></i></a>
+      </div>
+      <div class="row" id="featured-products"></div>
+    </section>
+
+    <div class="container" id="dept-rows"></div>
+
+    <section class="home-closer mx-3 mx-lg-5 mb-5">
+      <div class="home-closer-copy">
+        <span class="home-kicker">Your next favourite is waiting</span>
+        <h2>A good find can make your day.</h2>
+        <p>Take a look around and discover something that fits your life.</p>
+        <a href="product.html" class="btn btn-primary">Start exploring <i class="fas fa-arrow-right ml-2"></i></a>
+      </div>
+      <div class="home-closer-art" aria-hidden="true"><i class="fas fa-bag-shopping"></i><span></span><span></span></div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="https://code.jquery.com/jquery-3.5.1.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/config.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/layout.js"></script>
+  <script src="js/render.js"></script>
+  <script src="js/home.js"></script>
+  <script src="js/sections.js"></script>
+</body>
+</html>
